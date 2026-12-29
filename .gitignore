@@ -1,0 +1,16 @@
+# 操作系统与临时文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Obsidian 设备相关的状态文件与缓存
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
+# 插件/主题的本体文件（体积大，可重新下载）
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/themes/*/theme.css
